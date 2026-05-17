@@ -2,7 +2,7 @@
 
 ## Sobre o projeto
 
-Este projeto foi desenvolvido para a disciplina de Sistemas Evolutivos e Aplicados à Robótica, com o objetivo de comparar diferentes versões do algoritmo YOLO (You Only Look Once) em tarefas de detecção de objetos.
+Este projeto foi desenvolvido para a disciplina de Sistemas Evolutivos e Aplicados à Robótica, na Universidade Veiga de Almeida, com o objetivo de comparar diferentes versões do algoritmo YOLO (You Only Look Once) em tarefas de detecção de objetos.
 
 Os testes foram realizados utilizando imagens do COCO Dataset (Common Objects in Context), analisando métricas como:
 
